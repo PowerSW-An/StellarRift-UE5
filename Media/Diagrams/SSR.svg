@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>服务器回溯　/　如何判断过去的一枪？</title><desc>单射线   ·   服务器世界时间   ·   示意非采样</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#6f8377"/></marker><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#f4f0e6"/></pattern></defs><rect width="1200" height="680" fill="#e9e4d9"/><rect width="1200" height="680" fill="url(#grid)"/>
+<text x="42" y="44" font-size="17" fill="#6f8377" text-anchor="start" font-weight="700">STELLAR  RIFT     /     ENGINEERING     +     03</text>
+<text x="42" y="94" font-size="34" fill="#2e312c" text-anchor="start" font-weight="700">服务器回溯　/　如何判断过去的一枪？</text>
+<text x="1154" y="91" font-size="19" fill="#6f7168" text-anchor="end" font-weight="500">单射线   ·   服务器世界时间   ·   示意非采样</text>
+<path d="M42 119H1158" stroke="#c5bcaa" fill="none" stroke-width="2.4"/>
+<path d="M78 221H1120" stroke="#6f7168" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<circle cx="120" cy="221" r="7" fill="#6f7168"/>
+<text x="120" y="194" font-size="20" fill="#6f7168" text-anchor="middle" font-weight="500">最旧帧</text>
+<circle cx="357" cy="221" r="7" fill="#70889a"/>
+<text x="357" y="194" font-size="20" fill="#70889a" text-anchor="middle" font-weight="500">较早帧</text>
+<circle cx="544" cy="221" r="7" fill="#a17d5b"/>
+<text x="544" y="194" font-size="20" fill="#a17d5b" text-anchor="middle" font-weight="500">HitTime</text>
+<circle cx="721" cy="221" r="7" fill="#70889a"/>
+<text x="721" y="194" font-size="20" fill="#70889a" text-anchor="middle" font-weight="500">较晚帧</text>
+<circle cx="920" cy="221" r="7" fill="#6f7168"/>
+<text x="920" y="194" font-size="20" fill="#6f7168" text-anchor="middle" font-weight="500">最新帧</text>
+<circle cx="1082" cy="221" r="7" fill="#2e312c"/>
+<text x="1082" y="194" font-size="20" fill="#2e312c" text-anchor="middle" font-weight="500">当前时刻</text>
+<text x="600" y="266" font-size="21" fill="#a17d5b" text-anchor="middle" font-weight="500">HitTime = Now − clamp(PingMs / 2000, 0.02, 0.6)   [s]</text>
+<rect x="49.0" y="306" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="49.0" y="322" width="4" height="60" fill="#70889a"/>
+<text x="218" y="343" font-size="22" fill="#70889a" text-anchor="middle" font-weight="650">01   查询目标历史</text>
+<text x="218" y="376" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">过旧跳过 · 过新取最新</text>
+<rect x="431.0" y="306" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="431.0" y="322" width="4" height="60" fill="#70889a"/>
+<text x="600" y="343" font-size="22" fill="#70889a" text-anchor="middle" font-weight="650">02   重建碰撞盒</text>
+<text x="600" y="376" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">精确帧或 Lerp + Slerp</text>
+<rect x="813.0" y="306" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="813.0" y="322" width="4" height="60" fill="#70889a"/>
+<text x="982" y="343" font-size="22" fill="#70889a" text-anchor="middle" font-weight="650">03   候选筛选</text>
+<text x="982" y="376" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">射程 · 前向投影 · 半径</text>
+<rect x="813.0" y="475" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="813.0" y="491" width="4" height="60" fill="#6f8377"/>
+<text x="982" y="512" font-size="22" fill="#6f8377" text-anchor="middle" font-weight="650">04   局部空间求交</text>
+<text x="982" y="545" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">三轴区间相交 · 选最近盒</text>
+<rect x="431.0" y="475" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="431.0" y="491" width="4" height="60" fill="#6f8377"/>
+<text x="600" y="512" font-size="22" fill="#6f8377" text-anchor="middle" font-weight="650">05   当前世界遮挡</text>
+<text x="600" y="545" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">静态与动态物体 · 排除阻挡</text>
+<rect x="49.0" y="475" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="49.0" y="491" width="4" height="60" fill="#6f8377"/>
+<text x="218" y="512" font-size="22" fill="#6f8377" text-anchor="middle" font-weight="650">06   最近可见命中</text>
+<text x="218" y="545" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">服务端伤害 · 未命中不扣血</text>
+<path d="M387 352H430" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M769 352H812" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M982 398V474" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M813 521H770" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M431 521H388" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M42 606H1158" stroke="#c5bcaa" fill="none" stroke-width="2.4"/>
+<text x="42" y="650" font-size="19" fill="#a17d5b" text-anchor="start" font-weight="500">限制：回溯对象是角色历史盒；移动掩体沿用查询时的世界状态。未表示霰弹或弹道分支。</text>
+</svg>

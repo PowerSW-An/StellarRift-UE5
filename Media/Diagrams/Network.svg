@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>一发 HitScan　/　网络时序</title><desc>远端玩家开火   ·   SSR 分支   ·   时间向下</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#6f8377"/></marker><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#f4f0e6"/></pattern></defs><rect width="1200" height="680" fill="#e9e4d9"/><rect width="1200" height="680" fill="url(#grid)"/>
+<text x="42" y="44" font-size="17" fill="#6f8377" text-anchor="start" font-weight="700">STELLAR  RIFT     /     ENGINEERING     +     02</text>
+<text x="42" y="94" font-size="34" fill="#2e312c" text-anchor="start" font-weight="700">一发 HitScan　/　网络时序</text>
+<text x="1154" y="91" font-size="19" fill="#6f7168" text-anchor="end" font-weight="500">远端玩家开火   ·   SSR 分支   ·   时间向下</text>
+<path d="M42 119H1158" stroke="#c5bcaa" fill="none" stroke-width="2.4"/>
+<text x="175" y="163" font-size="23" fill="#70889a" text-anchor="middle" font-weight="650">拥有者客户端</text>
+<path d="M175 185V585" stroke="#c5bcaa" fill="none" stroke-width="2.4" stroke-dasharray="7 7"/>
+<text x="600" y="163" font-size="23" fill="#70889a" text-anchor="middle" font-weight="650">服务器</text>
+<path d="M600 185V585" stroke="#c5bcaa" fill="none" stroke-width="2.4" stroke-dasharray="7 7"/>
+<text x="1025" y="163" font-size="23" fill="#70889a" text-anchor="middle" font-weight="650">其他相关客户端</text>
+<path d="M1025 185V585" stroke="#c5bcaa" fill="none" stroke-width="2.4" stroke-dasharray="7 7"/>
+<text x="175" y="215" font-size="20" fill="#2e312c" text-anchor="middle" font-weight="500">本地先播放开火</text>
+<path d="M175 269H599" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="388" y="253" font-size="19" fill="#6f8377" text-anchor="middle" font-weight="500">Server_Fire  /  起点、目标点</text>
+<text x="600" y="308" font-size="20" fill="#2e312c" text-anchor="middle" font-weight="500">检查武器与余弹，扣弹</text>
+<path d="M600 359H176" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="388" y="345" font-size="19" fill="#6f8377" text-anchor="middle" font-weight="500">Client_ReceiveAuthAmmo</text>
+<text x="600" y="401" font-size="20" fill="#2e312c" text-anchor="middle" font-weight="500">回溯检查 → 命中时处理伤害</text>
+<path d="M600 463H1024" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="812" y="447" font-size="19" fill="#6f8377" text-anchor="middle" font-weight="500">Multicast_RewindFire</text>
+<text x="175" y="470" font-size="18" fill="#6f7168" text-anchor="middle" font-weight="500">本地控制分支跳过重播</text>
+<text x="1025" y="500" font-size="18" fill="#6f7168" text-anchor="middle" font-weight="500">按命中结果点播放</text>
+<path d="M600 557H176" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<path d="M600 557H1024" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<text x="600" y="541" font-size="19" fill="#70889a" text-anchor="middle" font-weight="500">受害者血盾变化 → 相关连接的属性复制</text>
+<path d="M42 606H1158" stroke="#c5bcaa" fill="none" stroke-width="2.4"/>
+<text x="42" y="650" font-size="19" fill="#a17d5b" text-anchor="start" font-weight="500">实线：可靠 RPC（多播仅画远端表现）　/　虚线：状态复制，不保证与 RPC 的到达顺序。</text>
+</svg>

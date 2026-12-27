@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-labelledby="title desc" font-family="Segoe UI,Arial,sans-serif">
+  <title id="title">Hitscan, seeded shotgun spread and projectile replay</title>
+  <desc id="desc">Hitscan and shotgun evaluate one historical instant. Each projectile segment uses the target pose at its own latency-adjusted start time.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#e6e0d4"/></pattern>
+    <g id="pose" fill="#e2e7df" stroke="currentColor" stroke-width="2"><rect x="-10" y="-48" width="20" height="20" rx="2"/><rect x="-16" y="-24" width="32" height="48" rx="3"/><path d="M-13 24V49M13 24V49" stroke-width="7"/></g>
+    <g id="point"><circle r="6" fill="#f4f0e6" stroke="#6f8377" stroke-width="3"/></g>
+    <g id="hit"><circle r="10" fill="#e9e4d9" stroke="#a17d5b" stroke-width="2"/><circle r="4" fill="#a17d5b"/></g>
+  </defs>
+  <rect width="1200" height="440" rx="14" fill="#e9e4d9"/>
+  <path d="M24 90H1176V324H24Z" fill="url(#grid)"/>
+  <path d="M400 25V414M800 25V414M24 90H1176M24 324H1176" stroke="#c5bcaa"/>
+  <g fill="#2e312c" font-size="26" font-weight="700"><text x="36" y="57">01   瞬时射线 HitScan</text><text x="430" y="57">02   霰弹枪 Shotgun</text><text x="830" y="57">03   抛射物 Projectile</text></g>
+  <g color="#70889a"><use href="#pose" x="306" y="206"/><use href="#pose" x="692" y="206"/></g>
+  <g fill="none" stroke="#6f8377" stroke-width="2.5"><path d="M61 206H290"/><path d="M449 206L761 121M449 206L676 172M449 206L676 198M449 206L676 221M449 206L761 295"/></g>
+  <circle cx="600" cy="206" r="46" fill="none" stroke="#70889a" stroke-dasharray="5 5"/>
+  <use href="#point" x="61" y="206"/><use href="#point" x="449" y="206"/>
+  <use href="#hit" x="290" y="206"/><use href="#hit" x="676" y="172"/><use href="#hit" x="676" y="198"/><use href="#hit" x="676" y="221"/>
+  <g color="#70889a"><use href="#pose" x="937" y="238" opacity=".35"/><use href="#pose" x="1026" y="202" opacity=".6"/><use href="#pose" x="1112" y="168"/></g>
+  <path d="M846 260L928 149L1012 123L1110 175L1160 248" stroke="#6f8377" fill="none" stroke-width="3"/>
+  <path d="M846 260H1160" stroke="#8395ad" stroke-dasharray="4 6"/>
+  <use href="#point" x="846" y="260"/><use href="#point" x="928" y="149"/><use href="#point" x="1012" y="123"/><use href="#hit" x="1096" y="168"/>
+  <g fill="#4b514a" font-size="18"><text x="45" y="239">起点</text><text x="266" y="134">姿态(t)</text><text x="457" y="130">FRandomStream</text><text x="840" y="294">t₀</text><text x="908" y="128">t₁</text><text x="1030" y="124">t₂</text></g>
+  <g fill="#6f8377" font-size="21" font-weight="600"><text x="36" y="362">1 条射线 · 1 个查询时刻</text><text x="430" y="362">N 条射线 · 1 个查询时刻</text><text x="830" y="362">N 段轨迹 · N 个查询时刻</text></g>
+  <g fill="#4b514a" font-size="18"><text x="36" y="400">最近的可见命中</text><text x="430" y="400">Seed = f(PlayerId, ShotIndex)</text><text x="830" y="400">先比较轨迹段，再比较段内距离</text></g>
+</svg>

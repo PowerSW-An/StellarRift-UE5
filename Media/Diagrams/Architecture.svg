@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>模块架构　/　谁负责哪一段？</title><desc>Blaster   ·   UE 5.6   /   C++</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#6f8377"/></marker><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="#f4f0e6"/></pattern></defs><rect width="1200" height="680" fill="#e9e4d9"/><rect width="1200" height="680" fill="url(#grid)"/>
+<text x="42" y="44" font-size="17" fill="#6f8377" text-anchor="start" font-weight="700">STELLAR  RIFT     /     ENGINEERING     +     01</text>
+<text x="42" y="94" font-size="34" fill="#2e312c" text-anchor="start" font-weight="700">模块架构　/　谁负责哪一段？</text>
+<text x="1154" y="91" font-size="19" fill="#6f7168" text-anchor="end" font-weight="500">Blaster   ·   UE 5.6   /   C++</text>
+<path d="M42 119H1158" stroke="#c5bcaa" fill="none" stroke-width="2.4"/>
+<text x="218" y="162" font-size="20" fill="#6f7168" text-anchor="middle" font-weight="500">01   会话与旅行</text>
+<text x="600" y="162" font-size="20" fill="#6f7168" text-anchor="middle" font-weight="500">02   服务器规则</text>
+<text x="982" y="162" font-size="20" fill="#6f7168" text-anchor="middle" font-weight="500">03   战斗与判定</text>
+<rect x="49.0" y="188" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="49.0" y="204" width="4" height="60" fill="#70889a"/>
+<text x="218" y="225" font-size="22" fill="#70889a" text-anchor="middle" font-weight="650">Menu</text>
+<text x="218" y="258" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">创建 / 搜索 / 加入</text>
+<rect x="49.0" y="339" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="49.0" y="355" width="4" height="60" fill="#6f8377"/>
+<text x="218" y="376" font-size="22" fill="#6f8377" text-anchor="middle" font-weight="650">MultiplayerSessions</text>
+<text x="218" y="409" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">GameInstance 子系统</text>
+<rect x="49.0" y="490" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="49.0" y="506" width="4" height="60" fill="#2e312c"/>
+<text x="218" y="527" font-size="22" fill="#2e312c" text-anchor="middle" font-weight="650">OnlineSubsystem</text>
+<text x="218" y="560" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">Session 接口与异步委托</text>
+<path d="M218 280v57" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M218 431v57" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="431.0" y="188" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="431.0" y="204" width="4" height="60" fill="#70889a"/>
+<text x="600" y="225" font-size="22" fill="#70889a" text-anchor="middle" font-weight="650">LobbyGameMode</text>
+<text x="600" y="258" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">检查人数 · 切换地图</text>
+<rect x="431.0" y="339" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="431.0" y="355" width="4" height="60" fill="#6f8377"/>
+<text x="600" y="376" font-size="22" fill="#6f8377" text-anchor="middle" font-weight="650">TeamGameMode</text>
+<text x="600" y="409" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">分队 / 选类 / 计分</text>
+<rect x="431.0" y="490" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="431.0" y="506" width="4" height="60" fill="#2e312c"/>
+<text x="600" y="527" font-size="22" fill="#2e312c" text-anchor="middle" font-weight="650">GameState + PlayerState</text>
+<text x="600" y="560" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">共享状态 / 个人成绩</text>
+<path d="M600 280v57" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<path d="M600 431v57" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="813.0" y="188" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="813.0" y="204" width="4" height="60" fill="#70889a"/>
+<text x="982" y="225" font-size="22" fill="#70889a" text-anchor="middle" font-weight="650">BlasterCharacter</text>
+<text x="982" y="258" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">输入与受伤入口</text>
+<rect x="813.0" y="339" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="813.0" y="355" width="4" height="60" fill="#6f8377"/>
+<text x="982" y="376" font-size="22" fill="#6f8377" text-anchor="middle" font-weight="650">CombatComponent</text>
+<text x="982" y="409" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">装备 · 开火 · RPC</text>
+<rect x="813.0" y="490" width="338" height="92" rx="10" fill="#f4f0e6" stroke="#c5bcaa"/><rect x="813.0" y="506" width="4" height="60" fill="#2e312c"/>
+<text x="982" y="527" font-size="19" fill="#2e312c" text-anchor="middle" font-weight="650">LagCompensationComponent</text>
+<text x="982" y="560" font-size="18" fill="#2e312c" text-anchor="middle" font-weight="500">历史盒查询 · 服务端结算</text>
+<path d="M982 280v57" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M982 431v57" stroke="#6f8377" fill="none" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M42 606H1158" stroke="#c5bcaa" fill="none" stroke-width="2.4"/>
+<text x="42" y="650" font-size="19" fill="#a17d5b" text-anchor="start" font-weight="500">实线：调用或数据写入　 /　虚线：地图阶段衔接，实际 GameMode 由地图配置决定。</text>
+</svg>
